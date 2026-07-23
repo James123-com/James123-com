@@ -71,24 +71,24 @@ I am a highly motivated Bachelor of Computer Science student dedicated to master
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=James123&show_icons=true&theme=tokyonight&count_private=true&hide_title=false" alt="GitHub Stats" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=James123-com&show_icons=true&theme=tokyonight&count_private=true&hide_title=false" alt="GitHub Stats" width="100%"/>
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=James123&layout=compact&theme=tokyonight&hide_title=false" alt="Top Languages" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=James123-com&layout=compact&theme=tokyonight&hide_title=false" alt="Top Languages" width="100%"/>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=James123&theme=tokyonight" alt="Streak Stats" width="100%"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=James123-com&theme=tokyonight" alt="Streak Stats" width="100%"/>
     </td>
     <td width="50%" align="center">
-      <img src="https://github-profile-trophy.vercel.app/?username=James123&theme=tokyonight&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" width="100%"/>
+      <img src="https://github-profile-trophy.vercel.app/?username=James123-com&theme=tokyonight&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" width="100%"/>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=James123&theme=tokyonight&bg_color=1a1b26&color=7aa2f7&line=7aa2f7&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=James123-com&theme=tokyonight&bg_color=1a1b26&color=7aa2f7&line=7aa2f7&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%"/>
 </p>
 
 ---
@@ -121,16 +121,16 @@ I am a highly motivated Bachelor of Computer Science student dedicated to master
   <a href="mailto:25-cs-016@student.hitecuni.edu.pk" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://james123.github.io" target="_blank">
+  <a href="https://James123-com.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=about.me&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://leetcode.com/james123" target="_blank">
+  <a href="https://leetcode.com/James123-com" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/normal-badge.png?id=James123&color=blue&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/normal-badge.png?id=James123-com&color=blue&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
@@ -139,4 +139,5 @@ I am a highly motivated Bachelor of Computer Science student dedicated to master
   <i>"Simplicity is the soul of efficiency." — Austin Freeman</i><br>
   <sub>© 2026 Syed Muhammad Kashif. All rights reserved.</sub>
 </p>
+
 

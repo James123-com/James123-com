@@ -123,10 +123,10 @@ Copy this template into the root of every new repository:
 # Repository Name
 
 <p align="center">
-  <img src="https://img.shields.io/github/license/James123/REPO_NAME?style=flat-square" alt="License" />
-  <img src="https://img.shields.io/github/actions/workflow/status/James123/REPO_NAME/ci-cd.yml?style=flat-square" alt="CI Build" />
-  <img src="https://img.shields.io/github/stars/James123/REPO_NAME?style=flat-square" alt="Stars" />
-  <img src="https://img.shields.io/github/issues/James123/REPO_NAME?style=flat-square" alt="Issues" />
+  <img src="https://img.shields.io/github/license/James123-com/REPO_NAME?style=flat-square" alt="License" />
+  <img src="https://img.shields.io/github/actions/workflow/status/James123-com/REPO_NAME/ci-cd.yml?style=flat-square" alt="CI Build" />
+  <img src="https://img.shields.io/github/stars/James123-com/REPO_NAME?style=flat-square" alt="Stars" />
+  <img src="https://img.shields.io/github/issues/James123-com/REPO_NAME?style=flat-square" alt="Issues" />
 </p>
 
 A brief, 2-3 sentence description of the project detailing the problem it solves and the core technology stack.
@@ -152,7 +152,7 @@ Provide a brief architectural overview or a Mermaid diagram.
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/James123/REPO_NAME.git
+   git clone https://github.com/James123-com/REPO_NAME.git
    cd REPO_NAME
    ```
 2. Set up environment variables:
@@ -188,8 +188,8 @@ Use these premium badges in your main profile and repository readmes.
 
 | Category | Badge Code | Preview |
 | :--- | :--- | :--- |
-| **Profile Views** | `![Profile Views](https://komarev.com/normal-badge.png?id=James123&color=blue&style=flat-square)` | ![Profile Views Placeholder](https://img.shields.io/badge/views-100k-blue) |
-| **Followers** | `[![Followers](https://img.shields.io/github/followers/James123?style=social)](https://github.com/James123)` | [![Followers](https://img.shields.io/github/followers/octocat?style=social)](https://github.com/octocat) |
+| **Profile Views** | `![Profile Views](https://komarev.com/normal-badge.png?id=James123-com&color=blue&style=flat-square)` | ![Profile Views Placeholder](https://img.shields.io/badge/views-100k-blue) |
+| **Followers** | `[![Followers](https://img.shields.io/github/followers/James123-com?style=social)](https://github.com/James123-com)` | [![Followers](https://img.shields.io/github/followers/octocat?style=social)](https://github.com/octocat) |
 | **Python** | `![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)` | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
 | **C++** | `![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)` | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) |
 | **FastAPI** | `![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)` | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
@@ -256,4 +256,5 @@ To catch the attention of recruiters from Google, Meta, or NVIDIA, your profile 
 *   **MIT License:** Highly recommended for academic projects, libraries, and open-source packages. It is simple, permissive, and standard.
 *   **Apache 2.0 License:** Recommended for larger software projects, especially those dealing with patents, as it grants patent rights.
 *   **GPL v3 License:** Recommended if you want to force anyone modifying your code to also release their modifications under the same open-source terms.
+
 
